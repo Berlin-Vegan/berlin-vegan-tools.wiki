@@ -13,7 +13,7 @@ city                    | string      | location city
 latCoord                | double      | gps lat position
 longCoord               | double      | gps long position
 telephone               | string      | telephone number
-website                 | string      | webpage URL, without http/s
+website                 | string      | webpage URL
 email                   | string      | email address for location
 otMon...otSun           | string      | opening/closing times, format: xx - xx
 vegan                   | number      | 1 = omnivore, 2 = omnivore (vegan declared), 3 = vegetarian, 4 = vegetarian (vegan declared), 5 = 100% vegan, Berlin Vegan use only 2,4,5
