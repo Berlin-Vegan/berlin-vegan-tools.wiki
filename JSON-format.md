@@ -19,7 +19,6 @@ otMon...otSun           | string      | opening/closing times, format: xx - xx
 vegan                   | number      | 1 = omnivore, 2 = omnivore (vegan declared), 3 = vegetarian, 4 = vegetarian (vegan declared), 5 = 100% vegan, Berlin Vegan use only 2,4,5
 comment                 | string      | description for location (german)
 commentEnglish          | string      | description for location (english)
-openComment             | string      | description for location (german)
 
 ##Gastronomy locations
 
@@ -42,6 +41,7 @@ seatsIndoor             | number      | number of seats indoor , -1 = unknown
 wlan                    | number      | free wifi available<sup>1</sup>
 glutenFree              | number      | gluten free food available<sup>1</sup>
 tags                    | stringarray | used for type of location: Restaurant, Imbiss, Eiscafe, Cafe
+openComment             | string      | description for location (german)
 
 <sup>(1)</sup> 1 = yes, 0 = no, -1 = unknown
 
