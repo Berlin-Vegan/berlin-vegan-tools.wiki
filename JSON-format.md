@@ -26,6 +26,7 @@ api-endpoint: http://www.berlin-vegan.de/app/data/GastroLocations.json
 
 Fieldname               | Datatype    | Comment
 ----------------------- | ----------- | -------
+reviewURL               | String      | web url to a review
 district                | string      | district in the city
 pictures                | stringarray | url to picture, width, height
 publicTransport         | string      | public transport direction description
