@@ -1,6 +1,6 @@
-#json format
+# json format
 
-##Locations
+## Locations
 These fields are common for all location types.
 
 Fieldname               | Datatype    | Comment
@@ -20,7 +20,7 @@ vegan                   | number      | 1 = omnivore, 2 = omnivore (vegan declar
 comment                 | string      | description for location (german)
 commentEnglish          | string      | description for location (english)
 
-##Gastronomy locations
+## Gastronomy locations
 
 api-endpoint: http://www.berlin-vegan.de/app/data/GastroLocations.json
 
@@ -40,12 +40,14 @@ seatsOutdoor            | number      | number of seats, -1 = unknown
 seatsIndoor             | number      | number of seats indoor , -1 = unknown
 wlan                    | number      | free wifi available<sup>1</sup>
 glutenFree              | number      | gluten free food available<sup>1</sup>
-tags                    | stringarray | used for type of location: Restaurant, Imbiss, Eiscafe, Cafe
+tags                    | stringarray | used for type of location: Restaurant, Imbiss, Eiscafe, Cafe, Bar
 openComment             | string      | description for location (german)
+brunch                  | number      | brunch available <sup>1</sup>
+breakfast               | number      | breakfast available <sup>1</sup>
 
 <sup>(1)</sup> 1 = yes, 0 = no, -1 = unknown
 
-##Shopping locations
+## Shopping locations
 
 api-endpoint: http://www.berlin-vegan.de/app/data/ShoppingLocations.json
 
