@@ -14,7 +14,6 @@ latCoord                | double      | gps lat position
 longCoord               | double      | gps long position
 telephone               | string      | telephone number
 website                 | string      | webpage URL
-email                   | string      | email address for location
 otMon...otSun           | string      | opening/closing times, format: xx - xx
 vegan                   | number      | 1 = omnivore, 2 = omnivore (vegan declared), 3 = vegetarian, 4 = vegetarian (vegan declared), 5 = 100% vegan, Berlin Vegan use only 2,4,5
 comment                 | string      | description for location (german)
@@ -45,6 +44,7 @@ tags                    | stringarray | used for type of location: Restaurant, I
 openComment             | string      | description for location (german)
 brunch                  | number      | brunch available <sup>1</sup>
 breakfast               | number      | breakfast available <sup>1</sup>
+email                   | string      | email address for location
 
 <sup>(1)</sup> 1 = yes, 0 = no, -1 = unknown
 
